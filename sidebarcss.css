@@ -1,0 +1,36 @@
+.Sidebar{
+    
+    width: 72px;
+    position: fixed;
+    top: 50px;
+    left: 0;
+    bottom: 0;
+    
+}
+
+.sidebar-box{
+    height: 76px;
+}
+.sidebar-box:hover{
+    background-color: rgb(203, 196, 196);
+}
+.sidebar-img{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+.sidebar-text1{
+    padding-left: 18px;
+    font-size:10px ;
+}
+.sidebar-text2{
+    padding-left: 17px;
+    font-size:10px ;
+}
+.sidebar-text3{
+    padding-left: 9px;
+    font-size:10px ;
+}
+.sidebar-text4{
+    padding-left: 21px;
+    font-size:10px ;
+}
